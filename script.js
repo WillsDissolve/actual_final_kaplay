@@ -20,6 +20,10 @@ nn.on("load", () => {
         keyboard: ["right", "d"],
         gamepad: "dpad-right",
       },
+       shoot: {
+        keyboard: ["f"],
+        gamepad: "B",
+      },
     },
   });
 
