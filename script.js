@@ -304,13 +304,14 @@ nn.on("load", () => {
 
     //instructions
     const instructions = [
-      "use arrow keys to move",
-      "Press F to shoot spell",
-      "Press R after collecting 3 blue potions for bigger spell",
-      "collect blue poitions to increase speed",
-      "collect red potions to increase health",
-      "reach the portal to advance to next level",
-      "watch timer or you will LOSE!",
+      "Use arrow/WASD keys or D-pad to move.",
+      "Press F key or B button to shoot spell.",
+      "Press R key or Y button after", 
+      "collecting 3 blue potions for bigger spell.",
+      "Collect blue poitions to increase speed.",
+      "Collect red potions to increase health.",
+      "Reach the portal to advance to next level.",
+      "Watch timer or you will LOSE!",
     ];
     instructions.forEach((line, i) => {
       add([
@@ -509,7 +510,7 @@ nn.on("load", () => {
       }
     }
     onKeyPress("r", exAtk);
-
+    onGamepadButtonPress("north", exAtk);
 
     // CAMERA
     setCamScale(1);
