@@ -487,7 +487,7 @@ nn.on("load", () => {
       ]);
     }
     onKeyPress("f", shoot);
-    onGamepadButtonPress("B", shoot);
+    onGamepadButtonPress("east", shoot);
 
     function exAtk () {
       if (ene >= 3) {
